@@ -44,15 +44,15 @@ An AI agent skills toolkit for risk-based application testing, security debuggin
 
 [Explore the repository](https://github.com/sreenujathavath/TEST-ENGINEER) · [Getting started](https://github.com/sreenujathavath/TEST-ENGINEER/blob/main/START_HERE.md) · [Share feedback](https://github.com/sreenujathavath/TEST-ENGINEER/issues)
 
-### AI ENGINEER
+### [AI ENGINEER](https://github.com/sreenujathavath/AI-ENGINEER)
 
-![Visibility](https://img.shields.io/badge/plugin-private-475569?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.0-0369a1?style=flat-square) ![Visibility](https://img.shields.io/badge/source-public-15803d?style=flat-square)
 
-A private AI engineering plugin focused on building, testing and deploying AI applications, agents and websites, with workflows for engineering quality, business operations and source-backed regulatory research.
+An AI engineering plugin focused on building, testing and deploying AI applications, agents and websites, with workflows for engineering quality, business operations and source-backed regulatory research.
 
 Areas of focus include AI-native applications, SaaS development, agent workflows and deployment.
 
-*Project overview only; source code is not publicly available.*
+[Explore the repository](https://github.com/sreenujathavath/AI-ENGINEER) · [Getting started](https://github.com/sreenujathavath/AI-ENGINEER/blob/main/START_HERE.md) · [Share feedback](https://github.com/sreenujathavath/AI-ENGINEER/issues)
 
 ## Open to collaboration
 
