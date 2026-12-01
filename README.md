@@ -2,7 +2,7 @@
 
 <img src="assets/profile-banner.svg" alt="Building the AI Future — Innovation, Engineering, Impact" width="100%"/>
 
-# Jathavath Ashrith
+# Jathavath Sreenu
 
 **AI Founder · SaaS Platform Developer · AI Product Developer · Agentic AI Builder**
 
